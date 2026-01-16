@@ -1,0 +1,10 @@
+{
+    "notifications": [
+        {
+            "title": "Known Issues in 1.08",
+            "titleColor": "#FF0000",
+            "date": "2026-01-16T15:19:00Z",
+            "body": "Mission Bugs:\n\n• Treachery Co-op: Abandoned Soviet base will not switch to player ownership.\n\n• Incapacitation (single player and co-op): If respawn is enabled, Leechers will incorrectly respawn every time they enter coalescence state.\n\n• Emancipation Co-op: Crash after securing first base.\n\n• Duality (single player and co-op): If respawn is enabled, players killed by roaming Scrin unit will respawn uncontrollable.\n\n• Singularity Co-op: Scrin attacks don't begin after slave bases are freed.\n\n• Multipolarity (single player and co-op): Crashes if Soviet base is captured too early. Captured bases can be subsequently claimed by enemy.\n\n• Banishment: Captured & sold Nerve Centers don't contribute to objective.\n\n• Juncture Co-op: GDI forces are not hostile.\n\nOther:\n\n• Rare desync in any multiplayer games with bots."
+        }
+    ]
+}

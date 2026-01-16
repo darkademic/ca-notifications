@@ -1,0 +1,10 @@
+{
+    "notifications": [
+        {
+            "title": "Testing Notification",
+            "titleColor": "#FF0000",
+            "date": "2026-01-16T15:19:00Z",
+            "body": "Testing main menu notifications. This can be used to provide information such as known bugs or to advertise upcoming events."
+        }
+    ]
+}

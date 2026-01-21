@@ -1,0 +1,10 @@
+{
+    "notifications": [
+        {
+            "title": "Known Issues in 1.08.1",
+            "titleColor": "#FF0000",
+            "date": "2026-01-21T09:48:00Z",
+            "body": "Mission Bugs (fixed versions available on OpenRA Resource Center):\n\n• Reckoning and Ad Nihilum (Single Player and Co-op): On Very Hard and Brutal difficulty these missions will crash after a few minutes.\n\n• Subjugation Co-op: Only the first player is able to produce units.\n\n• Misc: Cloning Technicians/Civilians causes a crash.\n\nJoin our Discord for more info or to report any other bugs."
+        }
+    ]
+}

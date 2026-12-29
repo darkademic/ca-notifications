@@ -1,0 +1,10 @@
+{
+    "notifications": [
+        {
+            "title": "Known Issues in 1.10",
+            "titleColor": "#FF0000",
+            "date": "2026-12-29T22:56:00Z",
+            "body": "Mission Bugs:\n\n• Annexation (Single Player and Co-op): Will crash after 30 seconds. Can be played on 1.09 until a fix is released (progress is shared across versions).\n\nJoin our Discord for more info or to report any other bugs."
+        }
+    ]
+}
